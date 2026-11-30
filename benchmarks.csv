@@ -1,0 +1,8 @@
+circuit,inputs,gates,vectors,mode,seconds,failures
+adder-4,9,21,512,exhaustive,0.0,0
+adder-8,17,41,131072,exhaustive,0.002,0
+adder-16,33,81,100070,random+corner,0.003,0
+adder-32,65,161,100134,random+corner,0.005,0
+mult-4x4,8,72,256,exhaustive,0.001,0
+mult-8x8,16,336,65536,exhaustive,0.007,0
+parity-64,64,64,100132,random+corner,0.002,0
