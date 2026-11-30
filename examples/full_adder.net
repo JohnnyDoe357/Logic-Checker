@@ -1,0 +1,7 @@
+INPUT a b cin
+OUTPUT sum cout
+XOR x1 a b
+XOR sum x1 cin
+AND a1 a b
+AND a2 x1 cin
+OR cout a1 a2

@@ -1,0 +1,4 @@
+INPUT a b
+OUTPUT sum carry
+XOR sum a b
+AND carry a b
